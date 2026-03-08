@@ -13,17 +13,17 @@ if __name__ == "__main__":
 	autenticacion()
 	while True:
 		menu()
-		opcionElegida=int(input("Ingrese el número de la opción elegida:\n"))
-		opcionesValidas = [1, 2, 3, 4]
+		opcionElegida=input("Ingrese el número de la opción elegida:\n")
+		opcionesValidas = ["1", "2", "3", "4"]
 		if opcionElegida not in opcionesValidas:
 			print(f"Operación no reconocida")
-		elif opcionElegida ==  1:
+		elif opcionElegida ==  "1":
 			saldo=retiro(saldo)
-		elif opcionElegida == 2:
+		elif opcionElegida == "2":
 			saldo=deposito(saldo)
-		elif opcionElegida == 3:
+		elif opcionElegida == "3":
 			print(f"Su saldo actual es {saldo}")
 			time.sleep(1)
-		elif opcionElegida == 4:
+		elif opcionElegida == "4":
 			print(f"¡Hasta pronto!")
 			sys.exit(1)
